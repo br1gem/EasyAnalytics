@@ -1,0 +1,10 @@
+{
+  "name": "easyanalytics",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:browser": "node tests/browser.mjs",
+    "screenshots": "node tests/screenshots.mjs"
+  }
+}

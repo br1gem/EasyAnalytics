@@ -1,0 +1,42 @@
+/* Data and scenario */
+.source-summary { display: grid; gap: .25rem; }
+.source-summary__name { font-size: 1.55rem; line-height: 1.24; letter-spacing: -.035em; }
+.import { display: grid; gap: .6rem; padding: 0 1.15rem 1rem; }
+.import__drop {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: .85rem;
+  min-height: 6.15rem; padding: .9rem; border: 1px dashed var(--control-border); border-radius: var(--radius);
+  background: var(--accent-field); transition: background-color var(--fast) ease, border-color var(--fast) ease;
+}
+.import__drop--over { background: var(--accent-soft); border-color: var(--accent); }
+.import__icon { color: var(--accent); background: var(--surface); border: 1px solid var(--border); padding: .66rem; border-radius: .45rem; }
+.import__file { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; opacity: 0; pointer-events: none; }
+.import__file:focus-visible { clip-path: none; opacity: 1; position: static; width: min(90%, 18rem); height: auto; pointer-events: auto; }
+.import__actions { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .8rem; }
+.import__privacy, .import__status { font-size: .8125rem; }
+.import__status:empty { display: none; }
+.preview { min-width: 0; padding: .6rem; border: 1px solid var(--border); border-radius: .5rem; }
+.preview > .table-scroll { margin-block: .55rem; }
+.import__errors { padding-inline-start: 1.18rem; }
+.import__errors li + li { margin-top: .3rem; }
+.format-details { border-top: 1px solid var(--border); padding-top: .55rem; }
+.format-details > :not(summary) { margin-top: .5rem; }
+.data-search__field { margin-inline-start: auto; }
+.scenario { display: grid; gap: .85rem; padding: 0 1.15rem 1rem; }
+.scenario__baseline {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .55rem; padding: .65rem .75rem;
+  background: var(--raised); border-radius: .5rem;
+}
+.scenario__baseline dt, .scenario__result dt { font-size: .75rem; }
+.scenario__baseline dd { font-weight: 670; }
+.scenario__inputs { display: grid; gap: .55rem; }
+.scenario__range { display: grid; gap: .1rem; }
+.scenario__range .bar-scale { padding-block: 0; }
+.scenario__slider { width: 100%; height: 1.6rem; margin: 0; }
+.scenario__result { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .72rem; padding-block: .65rem; border-block: 1px solid var(--border); }
+.scenario__result dd { font-size: 1.22rem; font-weight: 690; line-height: 1.24; }
+.scenario__result .scenario__amount { color: var(--accent); font-size: 1.6rem; }
+.scenario > .button { justify-self: start; }
+.methodology { display: grid; gap: 0; padding-inline: 1.15rem; }
+.methodology > details { padding: .66rem 0; border-top: 1px solid var(--border); }
+.methodology p { margin-top: .45rem; max-width: 80ch; }
+

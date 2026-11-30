@@ -1,0 +1,37 @@
+/* Analytical surfaces */
+.panel--chart .panel__head { align-items: center; }
+.panel--chart .panel__head h2 { font-size: 1.13rem; }
+.chart__head-actions {
+  display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; max-width: 100%; min-width: 0;
+}
+.chart__head-actions .field { width: min(12rem, 100%); }
+.chart__head-actions select { width: 100%; }
+.chart__crosshair--horizontal { opacity: .5; }
+.chart__line--now { stroke-width: 2.45; }
+.chart__table[open] > summary, .format-details[open] > summary, .observation__details[open] > summary { color: var(--ink); }
+.chart__svg { animation: chart-refresh 145ms ease-out; }
+@keyframes chart-refresh { from { opacity: .74; } to { opacity: 1; } }
+
+.page--trends .panel:last-child:has(.stat-strip) { background: transparent; border-color: transparent; }
+.panel--transition { background: var(--raised); border-color: transparent; }
+.panel--transition .formula p { margin-top: .35rem; }
+.panel--transition .funnel-detail__value { font-size: clamp(2rem, 3.3vw, 3rem); color: var(--accent); }
+.funnel-stage .measure-bar { height: .58rem; }
+.funnel-list li .measure-bar__fill { fill: var(--series-1); }
+.funnel-stage__meta .warning { font-weight: 670; }
+.section-toolbar--segments {
+  padding: .2rem 1.15rem .75rem; border-bottom: 1px solid var(--border); margin-bottom: .8rem;
+}
+.segment-compare, .segment-compare__head, .segment-compare__scale {
+  display: grid; grid-template-columns: minmax(7rem, 1fr) repeat(2, minmax(0, 1.2fr)); gap: clamp(.52rem, 2.2vw, 2.1rem);
+}
+.segment-compare__head {
+  font-size: .75rem; font-weight: 650; color: var(--muted); padding-block: 0 .32rem;
+}
+.segment-compare__name { display: flex; align-items: baseline; gap: .5rem; }
+.segment-compare__name strong { min-width: 0; }
+.segment-compare__metric { display: grid; align-content: start; gap: .28rem; min-width: 0; }
+.segment-compare__metric strong { font-weight: 650; }
+.segment-compare__metric .measure-bar { height: .44rem; }
+.measure-bar__fill--conversion { fill: var(--chart-previous); }
+

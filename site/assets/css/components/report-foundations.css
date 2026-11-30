@@ -1,0 +1,74 @@
+/* Shared reports */
+.panel { min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); }
+.panel__head { padding: 1rem 1.15rem .82rem; display: flex; align-items: flex-start; justify-content: space-between; gap: .6rem; flex-wrap: wrap; }
+.panel__head p { margin-top: .3rem; font-size: .8125rem; }
+.panel__body { padding: 0 1.15rem .8rem; }
+.panel__end { padding: .75rem 1.15rem; border-top: 1px solid var(--border); }
+.text-link {
+  display: inline-flex; align-items: center; gap: .35rem; min-height: 1.6rem;
+  font-weight: 660; text-decoration: none;
+}
+.text-link .icon { width: .95rem; height: .95rem; }
+.empty { padding: .75rem 1rem; color: var(--muted); background: var(--raised); border-radius: .45rem; }
+.panel > .empty { margin: 0 1.15rem 1rem; }
+.summary-list { padding: 0 1.15rem .54rem; list-style: none; }
+.summary-list__row {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, auto) minmax(3.75rem, auto); gap: .6rem;
+  align-items: center; min-height: 2.4rem; border-top: 1px solid var(--border);
+}
+.summary-list__row > :not(:first-child) { text-align: right; }
+.stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.3rem), 1fr)); padding: 0 .65rem 1rem; }
+.stat-strip__item { padding: .65rem .5rem; border-bottom: 1px solid var(--border); min-width: 0; }
+.stat-strip__item dt { font-size: .75rem; }
+.stat-strip__item dd { font-size: 1.2rem; font-weight: 680; }
+.table-scroll { overflow-x: auto; overscroll-behavior-inline: contain; margin-inline: 1px; }
+.table-scroll:focus-visible { outline-offset: -3px; }
+.table { width: 100%; border-collapse: collapse; text-align: left; font-size: .8125rem; }
+.table th, .table td { padding: .65rem .72rem; min-height: 2.65rem; border-top: 1px solid var(--border); vertical-align: middle; }
+.table thead { background: var(--raised); color: var(--muted); }
+.table th { font-weight: 620; }
+.table th[scope="row"] { min-width: 7rem; }
+.table th:first-child, .table td:first-child { padding-inline-start: 1.15rem; }
+.table th:last-child, .table td:last-child { padding-inline-end: 1.15rem; }
+.table__number { text-align: right; white-space: nowrap; }
+.table__sort { padding: .12rem 0; border: none; background: transparent; color: inherit; font: inherit; }
+.table th[aria-sort] .table__sort { color: var(--accent); }
+.pagination {
+  display: flex; gap: .4rem; align-items: center; justify-content: space-between; flex-wrap: wrap;
+  padding: .62rem 1.15rem; border-top: 1px solid var(--border);
+}
+.pagination__buttons { display: flex; gap: .42rem; }
+.pagination > p { font-size: .8125rem; }
+/* Overview */
+.kpis {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: var(--surface);
+  border: 1px solid var(--border); border-radius: var(--radius);
+}
+.kpi {
+  position: relative; min-width: 0; min-height: 6.8rem; padding: 1rem 1.3rem .8rem; border: 0; background: transparent;
+  display: grid; align-content: start; gap: .34rem; text-align: left;
+  transition: background-color var(--fast) ease;
+}
+.kpi:first-child { border-radius: var(--radius) 0 0 var(--radius); }
+.kpi:last-child { border-radius: 0 var(--radius) var(--radius) 0; }
+.kpi + .kpi { border-inline-start: 1px solid var(--border); }
+.kpi[aria-pressed="true"] {
+  background: var(--accent-soft);
+  box-shadow: inset 0 -2px var(--accent);
+}
+.kpi[aria-pressed="true"] .kpi__label { color: var(--accent); }
+.kpi:focus-visible { z-index: 1; outline-offset: -3px; }
+.kpi__label { color: var(--muted); font-size: .8125rem; font-weight: 650; }
+.kpi--conversion .kpi__value { color: var(--accent); }
+.kpi__value { font-size: clamp(1.65rem, 3vw, 2.75rem); font-weight: 730; line-height: 1.04; letter-spacing: -.04em; }
+.kpi__delta { font-size: .75rem; font-weight: 650; }
+.observations { display: grid; gap: 0; padding-inline: 1.15rem; }
+.observations > .empty, .observations > .muted { margin-bottom: .75rem; }
+.observation {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .38rem .7rem;
+  padding: .92rem 0; border-top: 1px solid var(--border);
+}
+.observation p, .observation > a { grid-column: 1 / -1; }
+.observation p { font-size: .8125rem; }
+.observation__period { font-size: .75rem !important; }
+.observation__value { font-size: 1.05rem; font-weight: 680; white-space: nowrap; }

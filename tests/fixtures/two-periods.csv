@@ -1,0 +1,5 @@
+date,channel,device,visits,form_opens,booking_starts,booking_submissions,confirmed_bookings
+2026-11-01,organic,mobile,120,60,45,30,24
+2026-11-01,paid,mobile,140,70,50,40,28
+2026-11-02,organic,mobile,150,75,50,40,30
+2026-11-02,paid,mobile,170,90,60,50,38

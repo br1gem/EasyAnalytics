@@ -1,0 +1,33 @@
+/* First visit and overview report */
+.welcome {
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center;
+  position: relative; gap: 1rem; border: 1px solid var(--border); border-radius: var(--radius);
+  margin-bottom: .95rem; padding: .9rem 2.9rem .9rem 1.1rem; background: var(--accent-field);
+}
+.welcome__mark { width: 2rem; height: 2rem; color: var(--accent); }
+.welcome__body h2 { font-size: 1.12rem; }
+.welcome__body p { max-width: 53ch; color: var(--muted); font-size: .8125rem; margin-top: .22rem; }
+.welcome__actions { display: flex; flex-wrap: wrap; gap: .42rem; }
+.welcome__close { position: absolute; top: .3rem; right: .3rem; }
+.notice--success { display: flex; align-items: center; gap: .6rem; color: var(--positive); background: var(--positive-bg); }
+.report { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); min-width: 0; }
+.report .kpis { border: 0; border-bottom: 1px solid var(--border); border-radius: var(--radius) var(--radius) 0 0; }
+.report .panel--chart { border: none; border-radius: 0 0 var(--radius) var(--radius); }
+.kpi__top { display: flex; align-items: start; justify-content: space-between; gap: .25rem; }
+.kpi__top .icon { color: var(--muted); width: .94rem; height: .94rem; }
+.kpi[aria-pressed="true"] .kpi__top .icon { color: var(--accent); }
+.report-insight {
+  display: grid; grid-template-columns: 8rem minmax(0, 1fr) auto; gap: .8rem; align-items: center;
+  padding: .72rem 1.15rem; border-bottom: 1px solid var(--border); background: var(--canvas);
+}
+.report-insight h2 { color: var(--accent); font-size: .82rem; text-wrap: initial; }
+.report-insight h3 { margin: 0 0 .1rem; font-size: 1rem; letter-spacing: -.012em; text-wrap: initial; }
+.report-insight p { font-size: .8125rem; }
+.report-insight__actions { display: grid; gap: .24rem; justify-items: start; }
+.report-insight__actions .button { min-height: 2rem; padding-inline: .55rem; }
+.report-insight__actions .text-link { min-height: 1.1rem; font-size: .75rem; }
+.overview-detail .panel { background: transparent; border: 0; border-radius: 0; }
+.overview-detail .panel__head, .overview-detail .panel__end, .overview-detail .summary-list { padding-inline: 0; }
+.summary-list--bars .summary-list__row { row-gap: .16rem; padding-block: .38rem; }
+.summary-list--bars .measure-bar { grid-column: 1 / -1; height: .25rem; }
+

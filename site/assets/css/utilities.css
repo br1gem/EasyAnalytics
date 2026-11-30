@@ -1,0 +1,14 @@
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+.muted { color: var(--muted); }
+.accent { color: var(--positive); }
+.negative { color: var(--danger); }
+.warning { color: var(--warning); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important; animation-duration: 0s !important; transition-duration: 0s !important;
+  }
+  .button:active, .choice button:active { transform: none; }
+}

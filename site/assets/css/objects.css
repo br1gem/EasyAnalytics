@@ -1,0 +1,33 @@
+.shell {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  grid-template: auto 1fr / var(--rail) minmax(0, 1fr);
+}
+.topbar { grid-area: 1 / 2; }
+.sidebar { grid-area: 1 / 1 / span 2; }
+.workspace { grid-area: 2 / 2; min-width: 0; }
+.workspace__inner { max-width: 100rem; margin-inline: auto; padding: 1.65rem var(--gutter) 3rem; }
+#page-content { display: grid; gap: 1.25rem; }
+.split-grid, .funnel-grid, .data-grid, .insights-grid {
+  display: grid;
+  gap: 1.25rem;
+  min-width: 0;
+  align-items: start;
+}
+.split-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.funnel-grid { grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr); }
+.data-grid { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 1.75rem; }
+.insights-grid { grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr); }
+@media (max-width: 66rem) {
+  :root { --rail: 13rem; }
+}
+@media (max-width: 63.99rem) {
+  .shell { display: block; position: relative; }
+  .workspace__inner { padding-top: 1.45rem; }
+}
+@media (max-width: 48rem) {
+  :root { --gutter: 1rem; }
+  #page-content, .split-grid, .funnel-grid, .data-grid, .insights-grid { gap: 1rem; }
+  .split-grid, .funnel-grid, .data-grid, .insights-grid { grid-template-columns: minmax(0, 1fr); }
+}

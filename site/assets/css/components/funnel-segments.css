@@ -1,0 +1,37 @@
+/* Funnel and segments */
+.funnel-list, .segment-list { padding: 0; list-style: none; }
+.funnel-list { margin: 0 1.15rem; display: grid; gap: .35rem; }
+.funnel-stage {
+  display: grid; gap: .39rem; width: 100%; padding: .52rem; text-align: left;
+  border: 1px solid transparent; background: transparent; border-radius: .5rem;
+  transition: background-color var(--fast) ease;
+}
+.funnel-stage[aria-pressed="true"] { border-color: var(--border); background: var(--accent-soft); }
+.funnel-stage__title { display: grid; align-items: center; grid-template-columns: minmax(0, 1fr) auto minmax(3.65rem, auto); gap: .55rem; }
+.funnel-stage__title > :last-child { text-align: right; font-size: .8125rem; }
+.funnel-stage__name { display: flex; align-items: center; gap: .5rem; font-weight: 650; }
+.funnel-stage__index {
+  display: grid; place-items: center; flex: none; width: 1.4rem; height: 1.4rem;
+  border: 1px solid var(--control-border); border-radius: .3rem; color: var(--muted); font-size: .75rem;
+}
+.funnel-stage__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .12rem .5rem; font-size: .75rem; }
+.measure-bar { width: 100%; height: .62rem; border-radius: .16rem; }
+.measure-bar__track { fill: var(--raised); }
+.measure-bar__fill { fill: var(--series-1); }
+.funnel-list li:nth-child(3) .measure-bar__fill { fill: var(--series-2); }
+.funnel-list li:nth-child(4) .measure-bar__fill { fill: var(--series-3); }
+.funnel-list li:nth-child(5) .measure-bar__fill { fill: var(--series-4); }
+.bar-scale { display: flex; justify-content: space-between; gap: .25rem; padding-block: .5rem .7rem; font-size: .75rem; }
+.funnel-list + .bar-scale { margin-inline: 1.73rem; }
+.funnel-detail { margin: 0 1.15rem; padding: .75rem 0; border-top: 1px solid var(--border); }
+.funnel-detail__value { display: block; margin-block: .38rem .1rem; font-size: 1.95rem; letter-spacing: -.035em; }
+.detail-metrics { display: grid; gap: .5rem; margin-block: .75rem; }
+.detail-metrics > div { display: flex; justify-content: space-between; gap: .5rem; }
+.detail-metrics dt { color: var(--muted); }
+.detail-metrics dd { font-weight: 680; text-align: right; }
+.formula { padding: .65rem .75rem; background: var(--raised); border-radius: .4rem; color: var(--muted); font-size: .8125rem; }
+.funnel-alert { margin: 0 1.15rem .9rem; padding: .65rem .75rem; border: 1px solid var(--border); border-radius: .45rem; background: var(--warning-bg); font-size: .8125rem; }
+.funnel-alert strong { color: var(--warning); }
+.segment-chart { margin: 0 1.15rem; }
+.segment-list__row { border-top: 1px solid var(--border); padding-block: .65rem .6rem; display: grid; gap: .35rem; }
+.segment-list__row .measure-bar { height: .82rem; }

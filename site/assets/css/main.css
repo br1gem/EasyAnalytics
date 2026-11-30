@@ -1,0 +1,17 @@
+@import url("settings.css");
+@import url("generic.css");
+@import url("elements.css");
+@import url("objects.css");
+/* Component groups retain the order of the existing cascade. */
+@import url("components/shell.css");
+@import url("components/controls.css");
+@import url("components/report-foundations.css");
+@import url("components/charts.css");
+@import url("components/funnel-segments.css");
+@import url("components/data-scenario-foundations.css");
+@import url("components/responsive.css");
+@import url("components/overview.css");
+@import url("components/analytical-reports.css");
+@import url("components/import-scenario.css");
+@import url("components/learning-public.css");
+@import url("utilities.css");
